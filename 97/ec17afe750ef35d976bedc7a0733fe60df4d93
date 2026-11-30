@@ -1,0 +1,14 @@
+auth.mjs
+  h_7a1bb3dcd5e5dc 8-9
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "97ec17afe750ef35d976bedc7a0733fe60df4d93",
+  "prompts": {},
+  "humans": {
+    "h_7a1bb3dcd5e5dc": {
+      "author": "Jose Maria Sanchidrian Martin <josemsmari@ext.inditex.com>"
+    }
+  }
+}
